@@ -46,6 +46,7 @@ A collection of my LeetCode solutions focused on Data Structures, Algorithms, pr
 | [2609-find-the-longest-balanced-substring-of-a-binary-string](https://github.com/tvrindubhargavi/Leetcode/tree/master/2609-find-the-longest-balanced-substring-of-a-binary-string) |
 | [3330-find-the-original-typed-string-i](https://github.com/tvrindubhargavi/Leetcode/tree/master/3330-find-the-original-typed-string-i) |
 | [3456-find-special-substring-of-length-k](https://github.com/tvrindubhargavi/Leetcode/tree/master/3456-find-special-substring-of-length-k) |
+| [3884-first-matching-character-from-both-ends](https://github.com/tvrindubhargavi/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Counting
 |  |
 | ------- |
@@ -56,6 +57,7 @@ A collection of my LeetCode solutions focused on Data Structures, Algorithms, pr
 | [0005-longest-palindromic-substring](https://github.com/tvrindubhargavi/Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [1332-remove-palindromic-subsequences](https://github.com/tvrindubhargavi/Leetcode/tree/master/1332-remove-palindromic-subsequences) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/tvrindubhargavi/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [3884-first-matching-character-from-both-ends](https://github.com/tvrindubhargavi/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Backtracking
 |  |
 | ------- |
