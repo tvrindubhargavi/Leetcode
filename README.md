@@ -16,6 +16,7 @@ A collection of my LeetCode solutions focused on Data Structures, Algorithms, pr
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/tvrindubhargavi/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/tvrindubhargavi/Leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/tvrindubhargavi/Leetcode/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
+| [3131-find-the-integer-added-to-array-i](https://github.com/tvrindubhargavi/Leetcode/tree/master/3131-find-the-integer-added-to-array-i) |
 ## Binary Search
 |  |
 | ------- |
