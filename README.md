@@ -34,6 +34,7 @@ A collection of my LeetCode solutions focused on Data Structures, Algorithms, pr
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/tvrindubhargavi/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [2062-count-vowel-substrings-of-a-string](https://github.com/tvrindubhargavi/Leetcode/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/tvrindubhargavi/Leetcode/tree/master/2287-rearrange-characters-to-make-target-string) |
 ## String
 |  |
@@ -44,6 +45,7 @@ A collection of my LeetCode solutions focused on Data Structures, Algorithms, pr
 | [0058-length-of-last-word](https://github.com/tvrindubhargavi/Leetcode/tree/master/0058-length-of-last-word) |
 | [1332-remove-palindromic-subsequences](https://github.com/tvrindubhargavi/Leetcode/tree/master/1332-remove-palindromic-subsequences) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/tvrindubhargavi/Leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [2062-count-vowel-substrings-of-a-string](https://github.com/tvrindubhargavi/Leetcode/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/tvrindubhargavi/Leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/tvrindubhargavi/Leetcode/tree/master/2287-rearrange-characters-to-make-target-string) |
 | [2609-find-the-longest-balanced-substring-of-a-binary-string](https://github.com/tvrindubhargavi/Leetcode/tree/master/2609-find-the-longest-balanced-substring-of-a-binary-string) |
