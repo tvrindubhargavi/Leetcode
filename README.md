@@ -16,6 +16,7 @@ A collection of my LeetCode solutions focused on Data Structures, Algorithms, pr
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/tvrindubhargavi/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2347-best-poker-hand](https://github.com/tvrindubhargavi/Leetcode/tree/master/2347-best-poker-hand) |
 | [2373-largest-local-values-in-a-matrix](https://github.com/tvrindubhargavi/Leetcode/tree/master/2373-largest-local-values-in-a-matrix) |
+| [2570-merge-two-2d-arrays-by-summing-values](https://github.com/tvrindubhargavi/Leetcode/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [2639-find-the-width-of-columns-of-a-grid](https://github.com/tvrindubhargavi/Leetcode/tree/master/2639-find-the-width-of-columns-of-a-grid) |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/tvrindubhargavi/Leetcode/tree/master/2656-maximum-sum-with-exactly-k-elements) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/tvrindubhargavi/Leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -45,6 +46,7 @@ A collection of my LeetCode solutions focused on Data Structures, Algorithms, pr
 | [2062-count-vowel-substrings-of-a-string](https://github.com/tvrindubhargavi/Leetcode/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/tvrindubhargavi/Leetcode/tree/master/2287-rearrange-characters-to-make-target-string) |
 | [2347-best-poker-hand](https://github.com/tvrindubhargavi/Leetcode/tree/master/2347-best-poker-hand) |
+| [2570-merge-two-2d-arrays-by-summing-values](https://github.com/tvrindubhargavi/Leetcode/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [2869-minimum-operations-to-collect-elements](https://github.com/tvrindubhargavi/Leetcode/tree/master/2869-minimum-operations-to-collect-elements) |
 ## String
 |  |
@@ -73,6 +75,7 @@ A collection of my LeetCode solutions focused on Data Structures, Algorithms, pr
 | [0005-longest-palindromic-substring](https://github.com/tvrindubhargavi/Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [1332-remove-palindromic-subsequences](https://github.com/tvrindubhargavi/Leetcode/tree/master/1332-remove-palindromic-subsequences) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/tvrindubhargavi/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [2570-merge-two-2d-arrays-by-summing-values](https://github.com/tvrindubhargavi/Leetcode/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/tvrindubhargavi/Leetcode/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3884-first-matching-character-from-both-ends](https://github.com/tvrindubhargavi/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Backtracking
