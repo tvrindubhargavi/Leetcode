@@ -19,6 +19,7 @@ A collection of my LeetCode solutions focused on Data Structures, Algorithms, pr
 | [2639-find-the-width-of-columns-of-a-grid](https://github.com/tvrindubhargavi/Leetcode/tree/master/2639-find-the-width-of-columns-of-a-grid) |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/tvrindubhargavi/Leetcode/tree/master/2656-maximum-sum-with-exactly-k-elements) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/tvrindubhargavi/Leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
+| [2798-number-of-employees-who-met-the-target](https://github.com/tvrindubhargavi/Leetcode/tree/master/2798-number-of-employees-who-met-the-target) |
 | [2869-minimum-operations-to-collect-elements](https://github.com/tvrindubhargavi/Leetcode/tree/master/2869-minimum-operations-to-collect-elements) |
 | [2899-last-visited-integers](https://github.com/tvrindubhargavi/Leetcode/tree/master/2899-last-visited-integers) |
 | [2980-check-if-bitwise-or-has-trailing-zeros](https://github.com/tvrindubhargavi/Leetcode/tree/master/2980-check-if-bitwise-or-has-trailing-zeros) |
