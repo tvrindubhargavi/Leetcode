@@ -16,6 +16,7 @@ A collection of my LeetCode solutions focused on Data Structures, Algorithms, pr
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/tvrindubhargavi/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2347-best-poker-hand](https://github.com/tvrindubhargavi/Leetcode/tree/master/2347-best-poker-hand) |
 | [2373-largest-local-values-in-a-matrix](https://github.com/tvrindubhargavi/Leetcode/tree/master/2373-largest-local-values-in-a-matrix) |
+| [2558-take-gifts-from-the-richest-pile](https://github.com/tvrindubhargavi/Leetcode/tree/master/2558-take-gifts-from-the-richest-pile) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/tvrindubhargavi/Leetcode/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [2639-find-the-width-of-columns-of-a-grid](https://github.com/tvrindubhargavi/Leetcode/tree/master/2639-find-the-width-of-columns-of-a-grid) |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/tvrindubhargavi/Leetcode/tree/master/2656-maximum-sum-with-exactly-k-elements) |
@@ -126,6 +127,7 @@ A collection of my LeetCode solutions focused on Data Structures, Algorithms, pr
 ## Simulation
 |  |
 | ------- |
+| [2558-take-gifts-from-the-richest-pile](https://github.com/tvrindubhargavi/Leetcode/tree/master/2558-take-gifts-from-the-richest-pile) |
 | [2899-last-visited-integers](https://github.com/tvrindubhargavi/Leetcode/tree/master/2899-last-visited-integers) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/tvrindubhargavi/Leetcode/tree/master/3069-distribute-elements-into-two-arrays-i) |
 ## Bit Manipulation
@@ -138,4 +140,8 @@ A collection of my LeetCode solutions focused on Data Structures, Algorithms, pr
 | ------- |
 | [2373-largest-local-values-in-a-matrix](https://github.com/tvrindubhargavi/Leetcode/tree/master/2373-largest-local-values-in-a-matrix) |
 | [2639-find-the-width-of-columns-of-a-grid](https://github.com/tvrindubhargavi/Leetcode/tree/master/2639-find-the-width-of-columns-of-a-grid) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [2558-take-gifts-from-the-richest-pile](https://github.com/tvrindubhargavi/Leetcode/tree/master/2558-take-gifts-from-the-richest-pile) |
 <!---LeetCode Topics End-->
