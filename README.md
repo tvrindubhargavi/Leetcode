@@ -19,6 +19,7 @@ A collection of my LeetCode solutions focused on Data Structures, Algorithms, pr
 | [2639-find-the-width-of-columns-of-a-grid](https://github.com/tvrindubhargavi/Leetcode/tree/master/2639-find-the-width-of-columns-of-a-grid) |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/tvrindubhargavi/Leetcode/tree/master/2656-maximum-sum-with-exactly-k-elements) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/tvrindubhargavi/Leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
+| [2899-last-visited-integers](https://github.com/tvrindubhargavi/Leetcode/tree/master/2899-last-visited-integers) |
 | [2980-check-if-bitwise-or-has-trailing-zeros](https://github.com/tvrindubhargavi/Leetcode/tree/master/2980-check-if-bitwise-or-has-trailing-zeros) |
 | [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/tvrindubhargavi/Leetcode/tree/master/3065-minimum-operations-to-exceed-threshold-value-i) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/tvrindubhargavi/Leetcode/tree/master/3069-distribute-elements-into-two-arrays-i) |
@@ -119,6 +120,7 @@ A collection of my LeetCode solutions focused on Data Structures, Algorithms, pr
 ## Simulation
 |  |
 | ------- |
+| [2899-last-visited-integers](https://github.com/tvrindubhargavi/Leetcode/tree/master/2899-last-visited-integers) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/tvrindubhargavi/Leetcode/tree/master/3069-distribute-elements-into-two-arrays-i) |
 ## Bit Manipulation
 |  |
