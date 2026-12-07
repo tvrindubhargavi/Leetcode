@@ -15,6 +15,7 @@ A collection of my LeetCode solutions focused on Data Structures, Algorithms, pr
 | [0852-peak-index-in-a-mountain-array](https://github.com/tvrindubhargavi/Leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/tvrindubhargavi/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2347-best-poker-hand](https://github.com/tvrindubhargavi/Leetcode/tree/master/2347-best-poker-hand) |
+| [2373-largest-local-values-in-a-matrix](https://github.com/tvrindubhargavi/Leetcode/tree/master/2373-largest-local-values-in-a-matrix) |
 | [2639-find-the-width-of-columns-of-a-grid](https://github.com/tvrindubhargavi/Leetcode/tree/master/2639-find-the-width-of-columns-of-a-grid) |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/tvrindubhargavi/Leetcode/tree/master/2656-maximum-sum-with-exactly-k-elements) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/tvrindubhargavi/Leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -126,5 +127,6 @@ A collection of my LeetCode solutions focused on Data Structures, Algorithms, pr
 ## Matrix
 |  |
 | ------- |
+| [2373-largest-local-values-in-a-matrix](https://github.com/tvrindubhargavi/Leetcode/tree/master/2373-largest-local-values-in-a-matrix) |
 | [2639-find-the-width-of-columns-of-a-grid](https://github.com/tvrindubhargavi/Leetcode/tree/master/2639-find-the-width-of-columns-of-a-grid) |
 <!---LeetCode Topics End-->
