@@ -9,6 +9,7 @@ A collection of my LeetCode solutions focused on Data Structures, Algorithms, pr
 | [0033-search-in-rotated-sorted-array](https://github.com/tvrindubhargavi/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/tvrindubhargavi/Leetcode/tree/master/0035-search-insert-position) |
 | [0045-jump-game-ii](https://github.com/tvrindubhargavi/Leetcode/tree/master/0045-jump-game-ii) |
+| [0046-permutations](https://github.com/tvrindubhargavi/Leetcode/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/tvrindubhargavi/Leetcode/tree/master/0051-n-queens) |
 | [0055-jump-game](https://github.com/tvrindubhargavi/Leetcode/tree/master/0055-jump-game) |
 | [0078-subsets](https://github.com/tvrindubhargavi/Leetcode/tree/master/0078-subsets) |
@@ -99,6 +100,7 @@ A collection of my LeetCode solutions focused on Data Structures, Algorithms, pr
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/tvrindubhargavi/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/tvrindubhargavi/Leetcode/tree/master/0022-generate-parentheses) |
+| [0046-permutations](https://github.com/tvrindubhargavi/Leetcode/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/tvrindubhargavi/Leetcode/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/tvrindubhargavi/Leetcode/tree/master/0078-subsets) |
 ## Algorithm X
