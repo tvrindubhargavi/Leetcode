@@ -17,6 +17,7 @@ A collection of my LeetCode solutions focused on Data Structures, Algorithms, pr
 | [1779-find-nearest-point-that-has-the-same-x-or-y-coordinate](https://github.com/tvrindubhargavi/Leetcode/tree/master/1779-find-nearest-point-that-has-the-same-x-or-y-coordinate) |
 | [1800-maximum-ascending-subarray-sum](https://github.com/tvrindubhargavi/Leetcode/tree/master/1800-maximum-ascending-subarray-sum) |
 | [2190-most-frequent-number-following-key-in-an-array](https://github.com/tvrindubhargavi/Leetcode/tree/master/2190-most-frequent-number-following-key-in-an-array) |
+| [2341-maximum-number-of-pairs-in-array](https://github.com/tvrindubhargavi/Leetcode/tree/master/2341-maximum-number-of-pairs-in-array) |
 | [2347-best-poker-hand](https://github.com/tvrindubhargavi/Leetcode/tree/master/2347-best-poker-hand) |
 | [2373-largest-local-values-in-a-matrix](https://github.com/tvrindubhargavi/Leetcode/tree/master/2373-largest-local-values-in-a-matrix) |
 | [2511-maximum-enemy-forts-that-can-be-captured](https://github.com/tvrindubhargavi/Leetcode/tree/master/2511-maximum-enemy-forts-that-can-be-captured) |
@@ -52,6 +53,7 @@ A collection of my LeetCode solutions focused on Data Structures, Algorithms, pr
 | [2062-count-vowel-substrings-of-a-string](https://github.com/tvrindubhargavi/Leetcode/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2190-most-frequent-number-following-key-in-an-array](https://github.com/tvrindubhargavi/Leetcode/tree/master/2190-most-frequent-number-following-key-in-an-array) |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/tvrindubhargavi/Leetcode/tree/master/2287-rearrange-characters-to-make-target-string) |
+| [2341-maximum-number-of-pairs-in-array](https://github.com/tvrindubhargavi/Leetcode/tree/master/2341-maximum-number-of-pairs-in-array) |
 | [2347-best-poker-hand](https://github.com/tvrindubhargavi/Leetcode/tree/master/2347-best-poker-hand) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/tvrindubhargavi/Leetcode/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [2869-minimum-operations-to-collect-elements](https://github.com/tvrindubhargavi/Leetcode/tree/master/2869-minimum-operations-to-collect-elements) |
@@ -76,6 +78,7 @@ A collection of my LeetCode solutions focused on Data Structures, Algorithms, pr
 | ------- |
 | [2190-most-frequent-number-following-key-in-an-array](https://github.com/tvrindubhargavi/Leetcode/tree/master/2190-most-frequent-number-following-key-in-an-array) |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/tvrindubhargavi/Leetcode/tree/master/2287-rearrange-characters-to-make-target-string) |
+| [2341-maximum-number-of-pairs-in-array](https://github.com/tvrindubhargavi/Leetcode/tree/master/2341-maximum-number-of-pairs-in-array) |
 | [2347-best-poker-hand](https://github.com/tvrindubhargavi/Leetcode/tree/master/2347-best-poker-hand) |
 ## Two Pointers
 |  |
