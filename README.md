@@ -46,6 +46,7 @@ A collection of my LeetCode solutions focused on Data Structures, Algorithms, pr
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/tvrindubhargavi/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [1015-smallest-integer-divisible-by-k](https://github.com/tvrindubhargavi/Leetcode/tree/master/1015-smallest-integer-divisible-by-k) |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/tvrindubhargavi/Leetcode/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/tvrindubhargavi/Leetcode/tree/master/2287-rearrange-characters-to-make-target-string) |
 | [2347-best-poker-hand](https://github.com/tvrindubhargavi/Leetcode/tree/master/2347-best-poker-hand) |
@@ -147,4 +148,12 @@ A collection of my LeetCode solutions focused on Data Structures, Algorithms, pr
 |  |
 | ------- |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/tvrindubhargavi/Leetcode/tree/master/2558-take-gifts-from-the-richest-pile) |
+## Math
+|  |
+| ------- |
+| [1015-smallest-integer-divisible-by-k](https://github.com/tvrindubhargavi/Leetcode/tree/master/1015-smallest-integer-divisible-by-k) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [1015-smallest-integer-divisible-by-k](https://github.com/tvrindubhargavi/Leetcode/tree/master/1015-smallest-integer-divisible-by-k) |
 <!---LeetCode Topics End-->
