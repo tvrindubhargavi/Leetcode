@@ -11,6 +11,7 @@ A collection of my LeetCode solutions focused on Data Structures, Algorithms, pr
 | [0045-jump-game-ii](https://github.com/tvrindubhargavi/Leetcode/tree/master/0045-jump-game-ii) |
 | [0051-n-queens](https://github.com/tvrindubhargavi/Leetcode/tree/master/0051-n-queens) |
 | [0055-jump-game](https://github.com/tvrindubhargavi/Leetcode/tree/master/0055-jump-game) |
+| [0078-subsets](https://github.com/tvrindubhargavi/Leetcode/tree/master/0078-subsets) |
 | [0198-house-robber](https://github.com/tvrindubhargavi/Leetcode/tree/master/0198-house-robber) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/tvrindubhargavi/Leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/tvrindubhargavi/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -99,6 +100,7 @@ A collection of my LeetCode solutions focused on Data Structures, Algorithms, pr
 | [0017-letter-combinations-of-a-phone-number](https://github.com/tvrindubhargavi/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/tvrindubhargavi/Leetcode/tree/master/0022-generate-parentheses) |
 | [0051-n-queens](https://github.com/tvrindubhargavi/Leetcode/tree/master/0051-n-queens) |
+| [0078-subsets](https://github.com/tvrindubhargavi/Leetcode/tree/master/0078-subsets) |
 ## Algorithm X
 |  |
 | ------- |
@@ -148,6 +150,7 @@ A collection of my LeetCode solutions focused on Data Structures, Algorithms, pr
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/tvrindubhargavi/Leetcode/tree/master/0078-subsets) |
 | [2869-minimum-operations-to-collect-elements](https://github.com/tvrindubhargavi/Leetcode/tree/master/2869-minimum-operations-to-collect-elements) |
 | [2980-check-if-bitwise-or-has-trailing-zeros](https://github.com/tvrindubhargavi/Leetcode/tree/master/2980-check-if-bitwise-or-has-trailing-zeros) |
 ## Matrix
