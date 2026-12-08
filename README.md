@@ -16,6 +16,7 @@ A collection of my LeetCode solutions focused on Data Structures, Algorithms, pr
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/tvrindubhargavi/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2347-best-poker-hand](https://github.com/tvrindubhargavi/Leetcode/tree/master/2347-best-poker-hand) |
 | [2373-largest-local-values-in-a-matrix](https://github.com/tvrindubhargavi/Leetcode/tree/master/2373-largest-local-values-in-a-matrix) |
+| [2511-maximum-enemy-forts-that-can-be-captured](https://github.com/tvrindubhargavi/Leetcode/tree/master/2511-maximum-enemy-forts-that-can-be-captured) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/tvrindubhargavi/Leetcode/tree/master/2558-take-gifts-from-the-richest-pile) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/tvrindubhargavi/Leetcode/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [2639-find-the-width-of-columns-of-a-grid](https://github.com/tvrindubhargavi/Leetcode/tree/master/2639-find-the-width-of-columns-of-a-grid) |
@@ -76,6 +77,7 @@ A collection of my LeetCode solutions focused on Data Structures, Algorithms, pr
 | [0005-longest-palindromic-substring](https://github.com/tvrindubhargavi/Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [1332-remove-palindromic-subsequences](https://github.com/tvrindubhargavi/Leetcode/tree/master/1332-remove-palindromic-subsequences) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/tvrindubhargavi/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [2511-maximum-enemy-forts-that-can-be-captured](https://github.com/tvrindubhargavi/Leetcode/tree/master/2511-maximum-enemy-forts-that-can-be-captured) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/tvrindubhargavi/Leetcode/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/tvrindubhargavi/Leetcode/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3884-first-matching-character-from-both-ends](https://github.com/tvrindubhargavi/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
