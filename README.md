@@ -24,6 +24,7 @@ A collection of my LeetCode solutions focused on Data Structures, Algorithms, pr
 | [2511-maximum-enemy-forts-that-can-be-captured](https://github.com/tvrindubhargavi/Leetcode/tree/master/2511-maximum-enemy-forts-that-can-be-captured) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/tvrindubhargavi/Leetcode/tree/master/2558-take-gifts-from-the-richest-pile) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/tvrindubhargavi/Leetcode/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
+| [2605-form-smallest-number-from-two-digit-arrays](https://github.com/tvrindubhargavi/Leetcode/tree/master/2605-form-smallest-number-from-two-digit-arrays) |
 | [2639-find-the-width-of-columns-of-a-grid](https://github.com/tvrindubhargavi/Leetcode/tree/master/2639-find-the-width-of-columns-of-a-grid) |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/tvrindubhargavi/Leetcode/tree/master/2656-maximum-sum-with-exactly-k-elements) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/tvrindubhargavi/Leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -57,6 +58,7 @@ A collection of my LeetCode solutions focused on Data Structures, Algorithms, pr
 | [2341-maximum-number-of-pairs-in-array](https://github.com/tvrindubhargavi/Leetcode/tree/master/2341-maximum-number-of-pairs-in-array) |
 | [2347-best-poker-hand](https://github.com/tvrindubhargavi/Leetcode/tree/master/2347-best-poker-hand) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/tvrindubhargavi/Leetcode/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
+| [2605-form-smallest-number-from-two-digit-arrays](https://github.com/tvrindubhargavi/Leetcode/tree/master/2605-form-smallest-number-from-two-digit-arrays) |
 | [2869-minimum-operations-to-collect-elements](https://github.com/tvrindubhargavi/Leetcode/tree/master/2869-minimum-operations-to-collect-elements) |
 ## String
 |  |
@@ -127,6 +129,7 @@ A collection of my LeetCode solutions focused on Data Structures, Algorithms, pr
 ## Enumeration
 |  |
 | ------- |
+| [2605-form-smallest-number-from-two-digit-arrays](https://github.com/tvrindubhargavi/Leetcode/tree/master/2605-form-smallest-number-from-two-digit-arrays) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/tvrindubhargavi/Leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 ## Manacher
 |  |
