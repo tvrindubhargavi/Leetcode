@@ -15,6 +15,7 @@ A collection of my LeetCode solutions focused on Data Structures, Algorithms, pr
 | [0852-peak-index-in-a-mountain-array](https://github.com/tvrindubhargavi/Leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/tvrindubhargavi/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1779-find-nearest-point-that-has-the-same-x-or-y-coordinate](https://github.com/tvrindubhargavi/Leetcode/tree/master/1779-find-nearest-point-that-has-the-same-x-or-y-coordinate) |
+| [1800-maximum-ascending-subarray-sum](https://github.com/tvrindubhargavi/Leetcode/tree/master/1800-maximum-ascending-subarray-sum) |
 | [2347-best-poker-hand](https://github.com/tvrindubhargavi/Leetcode/tree/master/2347-best-poker-hand) |
 | [2373-largest-local-values-in-a-matrix](https://github.com/tvrindubhargavi/Leetcode/tree/master/2373-largest-local-values-in-a-matrix) |
 | [2511-maximum-enemy-forts-that-can-be-captured](https://github.com/tvrindubhargavi/Leetcode/tree/master/2511-maximum-enemy-forts-that-can-be-captured) |
