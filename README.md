@@ -56,6 +56,7 @@ A collection of my LeetCode solutions focused on Data Structures, Algorithms, pr
 | [1015-smallest-integer-divisible-by-k](https://github.com/tvrindubhargavi/Leetcode/tree/master/1015-smallest-integer-divisible-by-k) |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/tvrindubhargavi/Leetcode/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2190-most-frequent-number-following-key-in-an-array](https://github.com/tvrindubhargavi/Leetcode/tree/master/2190-most-frequent-number-following-key-in-an-array) |
+| [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/tvrindubhargavi/Leetcode/tree/master/2283-check-if-number-has-equal-digit-count-and-digit-value) |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/tvrindubhargavi/Leetcode/tree/master/2287-rearrange-characters-to-make-target-string) |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/tvrindubhargavi/Leetcode/tree/master/2341-maximum-number-of-pairs-in-array) |
 | [2347-best-poker-hand](https://github.com/tvrindubhargavi/Leetcode/tree/master/2347-best-poker-hand) |
@@ -73,6 +74,7 @@ A collection of my LeetCode solutions focused on Data Structures, Algorithms, pr
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/tvrindubhargavi/Leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/tvrindubhargavi/Leetcode/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/tvrindubhargavi/Leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/tvrindubhargavi/Leetcode/tree/master/2283-check-if-number-has-equal-digit-count-and-digit-value) |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/tvrindubhargavi/Leetcode/tree/master/2287-rearrange-characters-to-make-target-string) |
 | [2609-find-the-longest-balanced-substring-of-a-binary-string](https://github.com/tvrindubhargavi/Leetcode/tree/master/2609-find-the-longest-balanced-substring-of-a-binary-string) |
 | [3330-find-the-original-typed-string-i](https://github.com/tvrindubhargavi/Leetcode/tree/master/3330-find-the-original-typed-string-i) |
@@ -82,6 +84,7 @@ A collection of my LeetCode solutions focused on Data Structures, Algorithms, pr
 |  |
 | ------- |
 | [2190-most-frequent-number-following-key-in-an-array](https://github.com/tvrindubhargavi/Leetcode/tree/master/2190-most-frequent-number-following-key-in-an-array) |
+| [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/tvrindubhargavi/Leetcode/tree/master/2283-check-if-number-has-equal-digit-count-and-digit-value) |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/tvrindubhargavi/Leetcode/tree/master/2287-rearrange-characters-to-make-target-string) |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/tvrindubhargavi/Leetcode/tree/master/2341-maximum-number-of-pairs-in-array) |
 | [2347-best-poker-hand](https://github.com/tvrindubhargavi/Leetcode/tree/master/2347-best-poker-hand) |
