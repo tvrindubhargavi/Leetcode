@@ -15,6 +15,7 @@ A collection of my LeetCode solutions focused on Data Structures, Algorithms, pr
 | [0078-subsets](https://github.com/tvrindubhargavi/Leetcode/tree/master/0078-subsets) |
 | [0198-house-robber](https://github.com/tvrindubhargavi/Leetcode/tree/master/0198-house-robber) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/tvrindubhargavi/Leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
+| [0997-find-the-town-judge](https://github.com/tvrindubhargavi/Leetcode/tree/master/0997-find-the-town-judge) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/tvrindubhargavi/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1779-find-nearest-point-that-has-the-same-x-or-y-coordinate](https://github.com/tvrindubhargavi/Leetcode/tree/master/1779-find-nearest-point-that-has-the-same-x-or-y-coordinate) |
 | [1800-maximum-ascending-subarray-sum](https://github.com/tvrindubhargavi/Leetcode/tree/master/1800-maximum-ascending-subarray-sum) |
@@ -53,6 +54,7 @@ A collection of my LeetCode solutions focused on Data Structures, Algorithms, pr
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/tvrindubhargavi/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0997-find-the-town-judge](https://github.com/tvrindubhargavi/Leetcode/tree/master/0997-find-the-town-judge) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/tvrindubhargavi/Leetcode/tree/master/1015-smallest-integer-divisible-by-k) |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/tvrindubhargavi/Leetcode/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2190-most-frequent-number-following-key-in-an-array](https://github.com/tvrindubhargavi/Leetcode/tree/master/2190-most-frequent-number-following-key-in-an-array) |
@@ -176,4 +178,8 @@ A collection of my LeetCode solutions focused on Data Structures, Algorithms, pr
 |  |
 | ------- |
 | [1015-smallest-integer-divisible-by-k](https://github.com/tvrindubhargavi/Leetcode/tree/master/1015-smallest-integer-divisible-by-k) |
+## Graph Theory
+|  |
+| ------- |
+| [0997-find-the-town-judge](https://github.com/tvrindubhargavi/Leetcode/tree/master/0997-find-the-town-judge) |
 <!---LeetCode Topics End-->
