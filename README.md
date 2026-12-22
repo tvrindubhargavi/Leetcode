@@ -65,6 +65,7 @@ A collection of my LeetCode solutions focused on Data Structures, Algorithms, pr
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/tvrindubhargavi/Leetcode/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [2605-form-smallest-number-from-two-digit-arrays](https://github.com/tvrindubhargavi/Leetcode/tree/master/2605-form-smallest-number-from-two-digit-arrays) |
 | [2869-minimum-operations-to-collect-elements](https://github.com/tvrindubhargavi/Leetcode/tree/master/2869-minimum-operations-to-collect-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/tvrindubhargavi/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## String
 |  |
 | ------- |
@@ -82,6 +83,7 @@ A collection of my LeetCode solutions focused on Data Structures, Algorithms, pr
 | [2609-find-the-longest-balanced-substring-of-a-binary-string](https://github.com/tvrindubhargavi/Leetcode/tree/master/2609-find-the-longest-balanced-substring-of-a-binary-string) |
 | [3330-find-the-original-typed-string-i](https://github.com/tvrindubhargavi/Leetcode/tree/master/3330-find-the-original-typed-string-i) |
 | [3456-find-special-substring-of-length-k](https://github.com/tvrindubhargavi/Leetcode/tree/master/3456-find-special-substring-of-length-k) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/tvrindubhargavi/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/tvrindubhargavi/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Counting
 |  |
@@ -91,6 +93,7 @@ A collection of my LeetCode solutions focused on Data Structures, Algorithms, pr
 | [2287-rearrange-characters-to-make-target-string](https://github.com/tvrindubhargavi/Leetcode/tree/master/2287-rearrange-characters-to-make-target-string) |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/tvrindubhargavi/Leetcode/tree/master/2341-maximum-number-of-pairs-in-array) |
 | [2347-best-poker-hand](https://github.com/tvrindubhargavi/Leetcode/tree/master/2347-best-poker-hand) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/tvrindubhargavi/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Two Pointers
 |  |
 | ------- |
@@ -136,6 +139,7 @@ A collection of my LeetCode solutions focused on Data Structures, Algorithms, pr
 | [0045-jump-game-ii](https://github.com/tvrindubhargavi/Leetcode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/tvrindubhargavi/Leetcode/tree/master/0055-jump-game) |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/tvrindubhargavi/Leetcode/tree/master/2656-maximum-sum-with-exactly-k-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/tvrindubhargavi/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Enumeration
 |  |
 | ------- |
@@ -149,6 +153,7 @@ A collection of my LeetCode solutions focused on Data Structures, Algorithms, pr
 |  |
 | ------- |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/tvrindubhargavi/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/tvrindubhargavi/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Simulation
 |  |
 | ------- |
